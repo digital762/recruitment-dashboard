@@ -1,44 +1,44 @@
 {
- "asof": "2026-11-30T04:22:47.709Z",
+ "asof": "2026-12-02T04:25:20.692Z",
  "kpis": {
-  "applications": 2054,
-  "qualified_plus": 271,
-  "qual_rate": 0.13193768257059396,
-  "interview_plus": 84,
-  "offered_plus": 49,
+  "applications": 2098,
+  "qualified_plus": 289,
+  "qual_rate": 0.13775023832221164,
+  "interview_plus": 87,
+  "offered_plus": 52,
   "hired": 19,
-  "open_leads": 66,
-  "meta_spend": 31571,
-  "google_spend": 5037,
+  "open_leads": 72,
+  "meta_spend": 32614,
+  "google_spend": 5042,
   "linkedin_spend": 599,
-  "paid_spend": 37207,
-  "paid_qualified": 117,
-  "cost_per_qualified_paid": 318
+  "paid_spend": 38255,
+  "paid_qualified": 125,
+  "cost_per_qualified_paid": 306
  },
  "stages": [
   {
    "stage": "Rejected",
    "open": 0,
-   "closed": 1717,
-   "total": 1717
+   "closed": 1790,
+   "total": 1790
   },
   {
    "stage": "Qualified",
-   "open": 46,
-   "closed": 141,
-   "total": 187
+   "open": 54,
+   "closed": 148,
+   "total": 202
   },
   {
    "stage": "Interview",
-   "open": 5,
-   "closed": 30,
+   "open": 1,
+   "closed": 34,
    "total": 35
   },
   {
    "stage": "Offered",
-   "open": 15,
-   "closed": 15,
-   "total": 30
+   "open": 17,
+   "closed": 16,
+   "total": 33
   },
   {
    "stage": "Hired",
@@ -49,8 +49,8 @@
   {
    "stage": "Not set",
    "open": 0,
-   "closed": 66,
-   "total": 66
+   "closed": 19,
+   "total": 19
   }
  ],
  "weekly": [
@@ -128,113 +128,113 @@
   },
   {
    "week": "2026-09-28",
-   "applications": 102,
-   "qualified_plus": 14,
+   "applications": 107,
+   "qualified_plus": 21,
    "meta_spend": 1516,
    "google_spend": 251,
    "linkedin_spend": 0
   },
   {
    "week": "2026-10-05",
-   "applications": 190,
-   "qualified_plus": 35,
+   "applications": 204,
+   "qualified_plus": 43,
    "meta_spend": 1891,
    "google_spend": 469,
    "linkedin_spend": 0
   },
   {
    "week": "2026-10-12",
-   "applications": 167,
-   "qualified_plus": 17,
+   "applications": 62,
+   "qualified_plus": 2,
    "meta_spend": 1778,
    "google_spend": 284,
    "linkedin_spend": 0
   },
   {
    "week": "2026-10-19",
-   "applications": 127,
-   "qualified_plus": 17,
+   "applications": 0,
+   "qualified_plus": 0,
    "meta_spend": 1841,
    "google_spend": 218,
    "linkedin_spend": 0
   },
   {
    "week": "2026-10-26",
-   "applications": 124,
-   "qualified_plus": 25,
+   "applications": 0,
+   "qualified_plus": 0,
    "meta_spend": 1931,
    "google_spend": 202,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-02",
-   "applications": 123,
-   "qualified_plus": 17,
+   "applications": 0,
+   "qualified_plus": 0,
    "meta_spend": 2064,
    "google_spend": 212,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-09",
-   "applications": 142,
-   "qualified_plus": 36,
+   "applications": 0,
+   "qualified_plus": 0,
    "meta_spend": 2169,
    "google_spend": 233,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-16",
-   "applications": 133,
-   "qualified_plus": 25,
+   "applications": 0,
+   "qualified_plus": 0,
    "meta_spend": 2220,
    "google_spend": 109,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-23",
-   "applications": 115,
-   "qualified_plus": 8,
-   "meta_spend": 2123,
+   "applications": 0,
+   "qualified_plus": 0,
+   "meta_spend": 2124,
    "google_spend": 0,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-30",
-   "applications": 6,
+   "applications": 0,
    "qualified_plus": 0,
-   "meta_spend": 141,
-   "google_spend": 0,
+   "meta_spend": 1183,
+   "google_spend": 5,
    "linkedin_spend": 0
   }
  ],
  "sources": [
   {
    "source": "Untagged (organic, direct, referral)",
-   "applications": 1056,
-   "qualified_plus": 134,
-   "interview_plus": 53,
+   "applications": 1073,
+   "qualified_plus": 144,
+   "interview_plus": 56,
    "hired": 12,
-   "qual_rate": 0.1268939393939394,
+   "qual_rate": 0.1342031686859273,
    "spend": null,
    "cost_per_qualified": null
   },
   {
    "source": "Meta ads",
-   "applications": 720,
-   "qualified_plus": 112,
+   "applications": 740,
+   "qualified_plus": 120,
    "interview_plus": 21,
    "hired": 3,
-   "qual_rate": 0.15555555555555556,
-   "spend": 31571,
-   "cost_per_qualified": 282
+   "qual_rate": 0.16216216216216217,
+   "spend": 32614,
+   "cost_per_qualified": 272
   },
   {
    "source": "AI search (ChatGPT, Gemini)",
-   "applications": 200,
+   "applications": 207,
    "qualified_plus": 20,
    "interview_plus": 8,
    "hired": 4,
-   "qual_rate": 0.1,
+   "qual_rate": 0.0966183574879227,
    "spend": null,
    "cost_per_qualified": null
   },
@@ -245,8 +245,8 @@
    "interview_plus": 2,
    "hired": 0,
    "qual_rate": 0.08620689655172414,
-   "spend": 5037,
-   "cost_per_qualified": 1007
+   "spend": 5042,
+   "cost_per_qualified": 1008
   },
   {
    "source": "LinkedIn",
@@ -274,7 +274,7 @@
    "pillar": "Other ads",
    "live": "23 Nov – 30 Nov",
    "first": "2026-11-23",
-   "spend": 1719,
+   "spend": 2761,
    "applications": 0,
    "qualified_plus": 0,
    "qual_rate": null,
@@ -299,9 +299,9 @@
    "live": "19 Oct – 23 Nov",
    "first": "2026-10-19",
    "spend": 7119,
-   "applications": 153,
+   "applications": 152,
    "qualified_plus": 44,
-   "qual_rate": 0.2875816993464052,
+   "qual_rate": 0.2894736842105263,
    "cost_per_qualified": 162,
    "interview_plus": 5,
    "hired": 0
@@ -371,9 +371,9 @@
    "live": "No ad tag",
    "first": "",
    "spend": 0,
-   "applications": 98,
-   "qualified_plus": 18,
-   "qual_rate": 0.1836734693877551,
+   "applications": 119,
+   "qualified_plus": 26,
+   "qual_rate": 0.2184873949579832,
    "cost_per_qualified": null,
    "interview_plus": 8,
    "hired": 2
@@ -383,32 +383,22 @@
   {
    "period": "Next Step section, old form",
    "dates": "30 Sep – 21 Oct",
-   "applications": 525,
-   "apps_per_day": 23.863636363636363,
-   "qualified_plus": 73,
-   "qualified_per_day": 3.3181818181818183,
-   "qual_rate": 0.13904761904761906,
-   "still_open": 6
+   "applications": 373,
+   "apps_per_day": 16.954545454545453,
+   "qualified_plus": 66,
+   "qualified_per_day": 3,
+   "qual_rate": 0.1769436997319035,
+   "still_open": 55
   },
   {
    "period": "Tools section, old form",
    "dates": "22 Oct – 3 Nov",
-   "applications": 229,
-   "apps_per_day": 17.615384615384617,
-   "qualified_plus": 40,
-   "qualified_per_day": 3.076923076923077,
-   "qual_rate": 0.17467248908296942,
-   "still_open": 2
-  },
-  {
-   "period": "Tools section + Apply in 1 min + new form",
-   "dates": "4 Nov – 30 Nov",
-   "applications": 475,
-   "apps_per_day": 17.59259259259259,
-   "qualified_plus": 81,
-   "qualified_per_day": 3,
-   "qual_rate": 0.1705263157894737,
-   "still_open": 58
+   "applications": 0,
+   "apps_per_day": 0,
+   "qualified_plus": 0,
+   "qualified_per_day": 0,
+   "qual_rate": 0,
+   "still_open": 0
   }
  ],
  "cro_weekly": [
@@ -450,56 +440,56 @@
   },
   {
    "week": "2026-11-16",
-   "sheet_applications": 148,
+   "sheet_applications": 147,
    "tracked_submissions": 139,
-   "tracked_share": 0.9391891891891891
+   "tracked_share": 0.9455782312925171
   },
   {
    "week": "2026-11-23",
-   "sheet_applications": 135,
+   "sheet_applications": 132,
    "tracked_submissions": 135,
-   "tracked_share": 1
+   "tracked_share": 1.0227272727272727
   },
   {
    "week": "2026-11-30",
-   "sheet_applications": 6,
-   "tracked_submissions": 6,
-   "tracked_share": 1
+   "sheet_applications": 52,
+   "tracked_submissions": 53,
+   "tracked_share": 1.0192307692307692
   }
  ],
  "form_funnel": [
   {
    "step": "Clicked Apply in 1 min",
-   "people": 396
+   "people": 430
   },
   {
    "step": "Opened the new form",
-   "people": 396
+   "people": 430
   },
   {
    "step": "Pressed Continue",
-   "people": 307
+   "people": 332
   },
   {
    "step": "Picked a role",
-   "people": 290
+   "people": 313
   },
   {
    "step": "Chose a CV file",
-   "people": 196
+   "people": 214
   },
   {
    "step": "Submitted (clicked Apply now after the CV)",
-   "people": 182
+   "people": 199
   },
   {
    "step": "Old form: submissions PostHog recorded",
-   "people": 267,
+   "people": 291,
    "group": "old"
   },
   {
    "step": "Old form: landed directly on the form (Ready for your next move)",
-   "people": 53,
+   "people": 59,
    "group": "old"
   }
  ]
