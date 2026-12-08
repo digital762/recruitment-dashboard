@@ -3,6 +3,8 @@
 const RANK = {Hired: 4, Offered: 3, Interview: 2, Qualified: 1, Rejected: 0};
 const MONTHS = {january: 1, february: 2, march: 3, april: 4, may: 5, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12};
 const USD_TO_AED = 3.6725, CAMPAIGN_START = '2026-08-01';
+// Recruitment event (Careers Evening): every ad in this Meta campaign is the 'Recruitment event' pillar; its leads come from the event registrations sheet.
+const EVENT_CAMPAIGN = 'CE | UAE | Leads | Website | Budget-Recruitment', EVENT_PILLAR = 'Recruitment event';
 const pad = (n) => String(n).padStart(2, '0');
 const isQ = (s) => ['Qualified', 'Interview', 'Offered', 'Hired'].includes(s);
 const isI = (s) => ['Interview', 'Offered', 'Hired'].includes(s);
@@ -25,7 +27,7 @@ function sourceOf(src, camp) { const s = (src || '').toLowerCase(), c = camp || 
 // Supermetrics compact table ("[n]{a,b,c}:\n  x,y,z") -> rows
 function smRows(raw) { let j = raw; if (typeof j === 'string') { try { j = JSON.parse(j); } catch (e) {} } if (Array.isArray(j)) j = JSON.parse(j[0].text);
   const d = j && j.data ? j.data : j; const t = typeof d.data === 'string' ? d.data : d; const lines = String(t).split('\n'); const cols = /\{(.*)\}/.exec(lines[0])[1].split(',');
-  return lines.slice(1).map((l) => l.trim()).filter(Boolean).map((l) => { const v = l.split(','); const r = {}; r[cols[0]] = v[0]; r[cols[1]] = v.slice(1, v.length - 1).join(','); r[cols[2]] = Number(v[v.length - 1]) || 0; return r; }); }
+  return lines.slice(1).map((l) => l.trim()).filter(Boolean).map((l) => { const v = l.split(','); const r = {}; r[cols[0]] = v[0]; if (cols.length === 4) { r[cols[1]] = v[1]; r[cols[2]] = v.slice(2, v.length - 1).join(','); r[cols[3]] = Number(v[v.length - 1]) || 0; return r; } r[cols[1]] = v.slice(1, v.length - 1).join(','); r[cols[2]] = Number(v[v.length - 1]) || 0; return r; }); }
 // PostHog pipe table -> rows
 function phRows(txt) { const lines = String(txt).trim().split('\n').filter((l) => l.includes('|')); const cols = lines[0].split('|').map((s) => s.trim());
   return lines.slice(1).map((l) => { const v = l.split('|'); const r = {}; cols.forEach((c, i) => { const x = (v[i] || '').trim(); r[c] = /^-?\d+(\.\d+)?$/.test(x) ? Number(x) : x; }); return r; }); }
@@ -49,7 +51,7 @@ function build(inp) {
   const apps = Array.from(people.values());
   // spend
   const spend = [];
-  smRows(inp.meta).forEach((r) => spend.push({date: isoWeekMonday(r.Yearweekiso), channel: 'Meta', ad: r.ad_name, cost: r.cost}));
+  smRows(inp.meta).forEach((r) => spend.push({date: isoWeekMonday(r.Yearweekiso), channel: 'Meta', ad: r.ad_name, campaign: r.adcampaign_name || '', cost: r.cost}));
   smRows(inp.google).forEach((r) => { const dt = r.date || isoWeekMonday(r.Yearweekiso); if (dt >= CAMPAIGN_START || (r.Yearweekiso && isoWeekMonday(r.Yearweekiso) >= '2026-07-27')) spend.push({date: dt, channel: 'Google', ad: r.Campaignname, cost: r.Cost}); });
   smRows(inp.linkedin).forEach((r) => { const dt = r.date || isoWeekMonday(r.yearWeekIso); if (dt >= CAMPAIGN_START) spend.push({date: dt, channel: 'LinkedIn', ad: r.campaignName, cost: r.spend * USD_TO_AED}); });
   const sum = (a, f) => a.reduce((s, r) => s + f(r), 0);
@@ -73,7 +75,11 @@ function build(inp) {
   const sources = Array.from(S.values()).map((r) => { const sp = spendOf[r.source] ? ch(spendOf[r.source]) : null; return Object.assign(r, {qual_rate: r.applications ? r.qualified_plus / r.applications : 0, spend: sp, cost_per_qualified: sp != null && r.qualified_plus ? Math.round(sp / r.qualified_plus) : null}); }).sort((a, b) => b.applications - a.applications);
   // pillars
   const P = new Map(); const gp = (p) => { if (!P.has(p)) P.set(p, {pillar: p, first: '', last: '', spend: 0, applications: 0, qualified_plus: 0, interview_plus: 0, hired: 0}); return P.get(p); };
-  spend.filter((s) => s.channel === 'Meta').forEach((s) => { const r = gp(pillarOfAd(s.ad) || 'Other ads'); r.spend += s.cost; if (s.date && s.cost > 1) { if (!r.first || s.date < r.first) r.first = s.date; if (!r.last || s.date > r.last) r.last = s.date; } });
+  spend.filter((s) => s.channel === 'Meta').forEach((s) => { const r = gp(s.campaign === EVENT_CAMPAIGN ? EVENT_PILLAR : (pillarOfAd(s.ad) || 'Other ads')); r.spend += s.cost; if (s.date && s.cost > 1) { if (!r.first || s.date < r.first) r.first = s.date; if (!r.last || s.date > r.last) r.last = s.date; } });
+  // event registrations (Registrations!A2:L): Meta-ad registrations count as the event pillar's applicants, 'Accepted' as qualified. Not added to the headline totals.
+  if (inp.event) { const seen = new Map(); vals(inp.event).forEach((v, i) => { v = v || []; const email = String(v[2] || '').trim().toLowerCase(), status = String(v[9] || '').trim(), channel = String(v[11] || '').trim();
+    if (channel !== 'Meta ads' || !(email || v[1])) return; const key = email || ('row' + i); seen.set(key, seen.get(key) || status === 'Accepted'); });
+    const r = gp(EVENT_PILLAR); seen.forEach((acc) => { r.applications++; if (acc) r.qualified_plus++; }); }
   apps.forEach((a) => { if (!a.pillar) return; const r = gp(a.pillar); r.applications++; if (isQ(a.stage)) r.qualified_plus++; if (isI(a.stage)) r.interview_plus++; if (a.stage === 'Hired') r.hired++; });
   const pillars = Array.from(P.values()).filter((r) => r.applications > 0 || r.spend > 50).map((r) => ({pillar: r.pillar, live: r.first ? fmtDay(r.first) + ' – ' + fmtDay(r.last) : 'No ad tag', first: r.first, spend: Math.round(r.spend), applications: r.applications, qualified_plus: r.qualified_plus, qual_rate: r.applications ? r.qualified_plus / r.applications : null, cost_per_qualified: r.qualified_plus && r.spend ? Math.round(r.spend / r.qualified_plus) : null, interview_plus: r.interview_plus, hired: r.hired})).sort((a, b) => (b.first || '') < (a.first || '') ? -1 : 1);
   // CRO periods

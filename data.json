@@ -1,19 +1,19 @@
 {
- "asof": "2026-12-08T12:01:48.326Z",
+ "asof": "2026-12-08T12:45:54.593Z",
  "kpis": {
-  "applications": 2202,
+  "applications": 2204,
   "qualified_plus": 301,
-  "qual_rate": 0.13669391462306993,
+  "qual_rate": 0.1365698729582577,
   "interview_plus": 88,
   "offered_plus": 52,
   "hired": 21,
   "open_leads": 76,
-  "meta_spend": 36483,
+  "meta_spend": 36527,
   "google_spend": 5079,
   "linkedin_spend": 599,
-  "paid_spend": 42161,
+  "paid_spend": 42205,
   "paid_qualified": 128,
-  "cost_per_qualified_paid": 329
+  "cost_per_qualified_paid": 330
  },
  "stages": [
   {
@@ -49,8 +49,8 @@
   {
    "stage": "Not set",
    "open": 0,
-   "closed": 39,
-   "total": 39
+   "closed": 41,
+   "total": 41
   }
  ],
  "weekly": [
@@ -208,9 +208,9 @@
   },
   {
    "week": "2026-12-07",
-   "applications": 40,
+   "applications": 42,
    "qualified_plus": 4,
-   "meta_spend": 898,
+   "meta_spend": 942,
    "google_spend": 10,
    "linkedin_spend": 0
   }
@@ -228,12 +228,12 @@
   },
   {
    "source": "Meta ads",
-   "applications": 781,
+   "applications": 783,
    "qualified_plus": 123,
    "interview_plus": 21,
    "hired": 3,
-   "qual_rate": 0.15749039692701663,
-   "spend": 36483,
+   "qual_rate": 0.15708812260536398,
+   "spend": 36527,
    "cost_per_qualified": 297
   },
   {
@@ -279,14 +279,26 @@
  ],
  "pillars": [
   {
+   "pillar": "Recruitment event",
+   "live": "30 Nov – 7 Dec",
+   "first": "2026-11-30",
+   "spend": 2353,
+   "applications": 322,
+   "qualified_plus": 27,
+   "qual_rate": 0.08385093167701864,
+   "cost_per_qualified": 87,
+   "interview_plus": 0,
+   "hired": 0
+  },
+  {
    "pillar": "Leadership",
    "live": "23 Nov – 7 Dec",
    "first": "2026-11-23",
-   "spend": 4175,
-   "applications": 83,
+   "spend": 4208,
+   "applications": 85,
    "qualified_plus": 12,
-   "qual_rate": 0.14457831325301204,
-   "cost_per_qualified": 348,
+   "qual_rate": 0.1411764705882353,
+   "cost_per_qualified": 351,
    "interview_plus": 0,
    "hired": 0
   },
@@ -294,7 +306,7 @@
    "pillar": "Other ads",
    "live": "23 Nov – 7 Dec",
    "first": "2026-11-23",
-   "spend": 2448,
+   "spend": 107,
    "applications": 0,
    "qualified_plus": 0,
    "qual_rate": null,
@@ -423,11 +435,11 @@
   {
    "period": "Tools section + Apply in 1 min + new form",
    "dates": "4 Nov – 8 Dec",
-   "applications": 624,
-   "apps_per_day": 17.82857142857143,
+   "applications": 626,
+   "apps_per_day": 17.885714285714286,
    "qualified_plus": 111,
    "qualified_per_day": 3.1714285714285713,
-   "qual_rate": 0.1778846153846154,
+   "qual_rate": 0.17731629392971246,
    "still_open": 70
   }
  ],
@@ -488,9 +500,9 @@
   },
   {
    "week": "2026-12-07",
-   "sheet_applications": 40,
-   "tracked_submissions": 38,
-   "tracked_share": 0.95
+   "sheet_applications": 42,
+   "tracked_submissions": 40,
+   "tracked_share": 0.9523809523809523
   }
  ],
  "form_funnel": [
@@ -520,7 +532,7 @@
   },
   {
    "step": "Old form: submissions PostHog recorded",
-   "people": 348,
+   "people": 350,
    "group": "old"
   },
   {
