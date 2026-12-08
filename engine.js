@@ -13,6 +13,7 @@ const parseSheetDate = (s) => { const m = /^([A-Za-z]+)\s+(\d{1,2})\s+(\d{4})/.e
 const isoWeekMonday = (yw) => { const m = /^(\d{4})\|(\d{1,2})$/.exec(String(yw || '')); if (!m) return ''; const y = +m[1], w = +m[2]; const j = new Date(Date.UTC(y, 0, 4)); j.setUTCDate(j.getUTCDate() - ((j.getUTCDay() + 6) % 7) + (w - 1) * 7); return j.toISOString().slice(0, 10); };
 
 function pillarOfAd(ad) { const a = (ad || '').toLowerCase();
+  if (a.includes('leadership')) return 'Leadership';
   if (a.includes('tools')) return 'Tools'; if (a.includes('next-step') || a.includes('next_step')) return 'Next Step'; if (a.includes('pitch')) return 'Bigger Pitch'; if (a.includes('box')) return 'Box'; if (a.includes('hero')) return 'Hero video'; if (a.includes('diana') || a.includes('oli') || a.includes('nada')) return 'People videos'; if (a.includes('halloween')) return 'Halloween'; return ''; }
 function sourceOf(src, camp) { const s = (src || '').toLowerCase(), c = camp || '';
   if (['facebook', 'instagram', 'ig'].includes(s) || c.startsWith('Bh-Recruitment')) return 'Meta ads';

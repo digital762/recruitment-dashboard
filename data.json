@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08T11:28:39.145Z",
+ "asof": "2026-12-08T11:57:13.935Z",
  "kpis": {
   "applications": 2202,
   "qualified_plus": 301,
@@ -279,10 +279,22 @@
  ],
  "pillars": [
   {
+   "pillar": "Leadership",
+   "live": "23 Nov – 7 Dec",
+   "first": "2026-11-23",
+   "spend": 4175,
+   "applications": 83,
+   "qualified_plus": 12,
+   "qual_rate": 0.14457831325301204,
+   "cost_per_qualified": 348,
+   "interview_plus": 0,
+   "hired": 0
+  },
+  {
    "pillar": "Other ads",
    "live": "23 Nov – 7 Dec",
    "first": "2026-11-23",
-   "spend": 6623,
+   "spend": 2448,
    "applications": 0,
    "qualified_plus": 0,
    "qual_rate": null,
@@ -379,9 +391,9 @@
    "live": "No ad tag",
    "first": "",
    "spend": 0,
-   "applications": 157,
-   "qualified_plus": 29,
-   "qual_rate": 0.18471337579617833,
+   "applications": 74,
+   "qualified_plus": 17,
+   "qual_rate": 0.22972972972972974,
    "cost_per_qualified": null,
    "interview_plus": 8,
    "hired": 2
