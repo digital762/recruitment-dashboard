@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08T11:25:30.651Z",
+ "asof": "2026-12-08T11:28:39.145Z",
  "kpis": {
   "applications": 2202,
   "qualified_plus": 301,
@@ -128,88 +128,88 @@
   },
   {
    "week": "2026-09-28",
-   "applications": 107,
-   "qualified_plus": 21,
+   "applications": 102,
+   "qualified_plus": 14,
    "meta_spend": 1516,
    "google_spend": 251,
    "linkedin_spend": 0
   },
   {
    "week": "2026-10-05",
-   "applications": 204,
-   "qualified_plus": 42,
+   "applications": 190,
+   "qualified_plus": 35,
    "meta_spend": 1891,
    "google_spend": 469,
    "linkedin_spend": 0
   },
   {
    "week": "2026-10-12",
-   "applications": 168,
-   "qualified_plus": 15,
+   "applications": 167,
+   "qualified_plus": 17,
    "meta_spend": 1778,
    "google_spend": 284,
    "linkedin_spend": 0
   },
   {
    "week": "2026-10-19",
-   "applications": 0,
-   "qualified_plus": 0,
+   "applications": 127,
+   "qualified_plus": 17,
    "meta_spend": 1841,
    "google_spend": 218,
    "linkedin_spend": 0
   },
   {
    "week": "2026-10-26",
-   "applications": 0,
-   "qualified_plus": 0,
+   "applications": 124,
+   "qualified_plus": 25,
    "meta_spend": 1931,
    "google_spend": 202,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-02",
-   "applications": 0,
-   "qualified_plus": 0,
+   "applications": 123,
+   "qualified_plus": 17,
    "meta_spend": 2064,
    "google_spend": 212,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-09",
-   "applications": 0,
-   "qualified_plus": 0,
+   "applications": 142,
+   "qualified_plus": 36,
    "meta_spend": 2169,
    "google_spend": 233,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-16",
-   "applications": 0,
-   "qualified_plus": 0,
+   "applications": 132,
+   "qualified_plus": 23,
    "meta_spend": 2220,
    "google_spend": 109,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-23",
-   "applications": 0,
-   "qualified_plus": 0,
+   "applications": 116,
+   "qualified_plus": 26,
    "meta_spend": 2124,
    "google_spend": 0,
    "linkedin_spend": 0
   },
   {
    "week": "2026-11-30",
-   "applications": 0,
-   "qualified_plus": 0,
+   "applications": 115,
+   "qualified_plus": 10,
    "meta_spend": 4154,
    "google_spend": 32,
    "linkedin_spend": 0
   },
   {
    "week": "2026-12-07",
-   "applications": 0,
-   "qualified_plus": 0,
+   "applications": 40,
+   "qualified_plus": 4,
    "meta_spend": 898,
    "google_spend": 10,
    "linkedin_spend": 0
@@ -391,22 +391,32 @@
   {
    "period": "Next Step section, old form",
    "dates": "30 Sep – 21 Oct",
-   "applications": 479,
-   "apps_per_day": 21.772727272727273,
-   "qualified_plus": 78,
-   "qualified_per_day": 3.5454545454545454,
-   "qual_rate": 0.162839248434238,
-   "still_open": 60
+   "applications": 525,
+   "apps_per_day": 23.863636363636363,
+   "qualified_plus": 73,
+   "qualified_per_day": 3.3181818181818183,
+   "qual_rate": 0.13904761904761906,
+   "still_open": 5
   },
   {
    "period": "Tools section, old form",
    "dates": "22 Oct – 3 Nov",
-   "applications": 0,
-   "apps_per_day": 0,
-   "qualified_plus": 0,
-   "qualified_per_day": 0,
-   "qual_rate": 0,
-   "still_open": 0
+   "applications": 229,
+   "apps_per_day": 17.615384615384617,
+   "qualified_plus": 40,
+   "qualified_per_day": 3.076923076923077,
+   "qual_rate": 0.17467248908296942,
+   "still_open": 1
+  },
+  {
+   "period": "Tools section + Apply in 1 min + new form",
+   "dates": "4 Nov – 8 Dec",
+   "applications": 624,
+   "apps_per_day": 17.82857142857143,
+   "qualified_plus": 111,
+   "qualified_per_day": 3.1714285714285713,
+   "qual_rate": 0.1778846153846154,
+   "still_open": 70
   }
  ],
  "cro_weekly": [
