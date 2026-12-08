@@ -120,7 +120,7 @@ const C = {slate: '#1F343F', sand: '#D9B9A0', powder: '#7BA0B2', green: '#2E8B57
 const int = d3.format(','), pct = d3.format('.1%'), dec1 = d3.format('.1f'), aed = (v) => v == null ? '' : 'AED ' + int(v);
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const wk = (iso) => { const d = new Date(iso + 'T00:00:00Z'); return d.getUTCDate() + ' ' + MON[d.getUTCMonth()]; };
-const CHANGES = [{date: '2026-10-22', label: 'Tools section 22 Oct'}, {date: '2026-11-04', label: 'Apply in 1 min + new form 4 Nov'}, {date: '2026-11-23', label: 'Leadership ads 23 Nov'}];
+const CHANGES = [{date: '2026-10-22', label: 'Tools section 22 Oct'}, {date: '2026-11-04', label: 'Apply in 1 min + new form 4 Nov'}, {date: '2026-11-24', label: 'Leadership ads 24 Nov'}];
 let DATA = null;
 function el(tag, attrs, text) { const e = document.createElement(tag); Object.entries(attrs || {}).forEach(([k, v]) => e.setAttribute(k, v)); if (text != null) e.textContent = text; return e; }
 function tip(box) { const t = el('div', {class: 'tip'}); box.appendChild(t); return {show(ev, lines) { t.replaceChildren(...lines.filter(Boolean).map((l, i) => { const d = el('div', {}, l); if (!i) d.style.fontWeight = 600; return d; })); t.style.display = 'block'; const b = box.getBoundingClientRect(); let x = ev.clientX - b.left + 12; if (x + t.offsetWidth > b.width) x = ev.clientX - b.left - t.offsetWidth - 12; t.style.left = Math.max(0, x) + 'px'; t.style.top = (ev.clientY - b.top + 12) + 'px'; }, hide() { t.style.display = 'none'; }}; }
