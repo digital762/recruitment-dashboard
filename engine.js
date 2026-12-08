@@ -16,6 +16,7 @@ const isoWeekMonday = (yw) => { const m = /^(\d{4})\|(\d{1,2})$/.exec(String(yw 
 
 function pillarOfAd(ad) { const a = (ad || '').toLowerCase();
   if (a.includes('leadership')) return 'Leadership';
+  if (a.includes('selective-hearing')) return 'Leadership';
   if (a.includes('tools')) return 'Tools'; if (a.includes('next-step') || a.includes('next_step')) return 'Next Step'; if (a.includes('pitch')) return 'Bigger Pitch'; if (a.includes('box')) return 'Box'; if (a.includes('hero')) return 'Hero video'; if (a.includes('diana') || a.includes('oli') || a.includes('nada')) return 'People videos'; if (a.includes('halloween')) return 'Halloween'; return ''; }
 function sourceOf(src, camp) { const s = (src || '').toLowerCase(), c = camp || '';
   if (['facebook', 'instagram', 'ig'].includes(s) || c.startsWith('Bh-Recruitment')) return 'Meta ads';
